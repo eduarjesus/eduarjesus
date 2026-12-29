@@ -29,3 +29,7 @@ I build small web tools in Panama. My background in mathematics shapes how I wor
 I’m learning how to monitor Docker services on a Raspberry Pi and explain server health with a single RGB light. The [LED exercise](https://github.com/eduarjesus/100-days-of-building/tree/main/standalone/raspberry-status-led) starts with simulated signals so anyone can follow along without hardware.
 
 **¿Prefieres estudiar en español?** [Explora los manuales](https://github.com/eduarjesus/100-days-of-building/blob/main/docs/Manuales.md).
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/eduardbermudez)
