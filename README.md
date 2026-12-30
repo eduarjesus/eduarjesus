@@ -2,13 +2,15 @@
 
 I build small web tools in Panama. My background in mathematics shapes how I work. I start with a question, check a small example by hand and turn it into a test someone else can repeat.
 
-## What I’m building
+## Two exercises to try
 
-[**100 Days of Building**](https://github.com/eduarjesus/100-days-of-building) is my open programming notebook. Each exercise pairs an English brief with a step-by-step guide in Spanish. The first question I’m exploring is how much work three sorting algorithms do on the same three numbers.
+**Which sort writes the least?** I tried bubble, selection and insertion sort on `[3, 1, 2]`. Each wrote four times. Changing the input to `[3, 2, 1]` changed the counts to **6, 2 and 5**. My visualizer lets you rewind each step and see why.
 
-**60 daily briefs** · **20 optional exercises** · **2 integration plans**
+[Explore the sorting lab](https://github.com/eduarjesus/100-days-of-building/pull/4) · [Browse 100 Days of Building](https://eduarjesus.github.io/100-days-of-building/) · [Track progress](https://github.com/eduarjesus/100-days-of-building#progress)
 
-[Browse the live catalog](https://eduarjesus.github.io/100-days-of-building/) · [Implementation progress](https://github.com/eduarjesus/100-days-of-building#progress)
+**Can you change the price without a mouse?** The first of [30 Days of Useful Web Interfaces](https://github.com/eduarjesus/30-days-of-useful-web-interfaces) is a coffee picker inspired by Chiriquí, Panama. Try the starter, switch bag sizes with the arrow keys and compare your approach with the solution.
+
+[Coffee picker and browser test](https://github.com/eduarjesus/30-days-of-useful-web-interfaces/tree/main/days/W01) · [Guía paso a paso en español](https://github.com/eduarjesus/30-days-of-useful-web-interfaces/tree/main/days/W01/Manual)
 
 ## Selected work
 
